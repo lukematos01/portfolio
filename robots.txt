@@ -1,0 +1,15 @@
+# Preferência de não uso para treinamento de IA; sinal compartilhado ainda em desenvolvimento.
+User-agent: __usage_ai-training
+Disallow: /
+
+# OpenAI — crawler associado a coleta para treinamento.
+User-agent: GPTBot
+Disallow: /
+
+# Google — controle de treinamento/grounding, independente da busca tradicional.
+User-agent: Google-Extended
+Disallow: /
+
+# Common Crawl — crawler cujos arquivos são usados por diversos projetos de dados.
+User-agent: CCBot
+Disallow: /
